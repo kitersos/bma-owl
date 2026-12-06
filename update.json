@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "applicationId": "org.vita3kplus.duolitegr",
   "channel": "beta",
-  "versionCode": 140056,
-  "versionName": "0.3.0-beta5.1",
+  "versionCode": 140058,
+  "versionName": "0.3.0-beta5.2",
   "minSdk": 28,
-  "downloadUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5/BMA_OWL_0.3.0-beta5.1_arm64.apk",
-  "sizeBytes": 68019300,
-  "sha256": "e0d32af22f6c706f9d6425adc2df059a626c193653e9f351cc3449b33db6d413",
-  "sourceUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5/BMA_OWL_0.3.0-beta5.1_Source.zip",
-  "sourceSha256": "446af59bc8f99d2d2bcbb173bb572247cc9354e324600d1259cc5e542ebb1913",
-  "publishedAt": "2026-12-06T04:58:20.572850+00:00",
-  "releaseNotes": "밤울 (BMA OWL) 0.3.0-beta5.1\n• 해상도·셰이더를0.01배 단위로 세부 조절\n• 숫자 직접 입력과 슬라이더,0.01/0.05/0.10 조절 간격 선택\n• 각각 조절에서 셰이더 항목을 바로 표시\n• 기존1배 기본값·게임별 설정·드라이버 선택 유지\n• L2 측정 기능 제거 상태 유지\n\n앱 업데이트로 전달하는 소규모 개선판입니다. 설치 확인은 Android 화면에서 진행합니다."
+  "downloadUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5/BMA_OWL_0.3.0-beta5.2_arm64.apk",
+  "sizeBytes": 68022592,
+  "sha256": "0281e42103153832ccd961c14ef31d95af8dd81e5eed1662e22f2312d3224a28",
+  "sourceUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5/BMA_OWL_0.3.0-beta5.2_Source.zip",
+  "sourceSha256": "a846d93b77336f3278ea72acf4a268a529aec572ba78b0047becbe58033c893a",
+  "publishedAt": "2026-12-06T08:44:58.436941+00:00",
+  "releaseNotes": "밤울 (BMA OWL) 0.3.0-beta5.2\n• 게임 메뉴의 스크롤 끝에서 앱이 종료되는 오류 수정\n• 게임 중 문자 입력창에도 같은 충돌 예방 적용\n• 배율 0.01배 세부 조절·게임별 설정·기존 게임 렌더링 유지\n\n별도 게시 없이 앱 업데이트로 전달하는 수정판입니다. 설치 확인은 Android 화면에서 진행합니다."
 }

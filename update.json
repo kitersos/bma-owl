@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "applicationId": "org.vita3kplus.duolitegr",
   "channel": "beta",
-  "versionCode": 140050,
-  "versionName": "0.3.0-beta4",
+  "versionCode": 140054,
+  "versionName": "0.3.0-beta5",
   "minSdk": 28,
-  "downloadUrl": "https://github.com/kitersos/bamkkot-vita/releases/download/v0.3.0-beta4/BamkkotVita_0.3.0-beta4_arm64.apk",
-  "sizeBytes": 40322684,
-  "sha256": "069f0c39ed8168d1a9188e72363f577115e2e6f088b6cf86c005c02ba53be6d3",
-  "sourceUrl": "https://github.com/kitersos/bamkkot-vita/releases/download/v0.3.0-beta4/BamkkotVita_0.3.0-beta4_Source.zip",
-  "sourceSha256": "5ddef3ba43a5d65c38bf8d49931459aa873bd79ecfabb36b1ad8929fe882f7ec",
-  "publishedAt": "2026-12-04T12:38:20.254423+00:00",
-  "releaseNotes": "밤꽃vita 0.3.0-beta4\n• L2 측정 단축키 제거, 일반 L2 입력 유지\n• 게임별 설정 분리 저장\n• 앱에서 새 버전 확인·다운로드·설치\n• 기존 세이브와 설정 유지\n\nDuo Lite에서 베타3→4 기기 내 업데이트와 L2 입력 시험을 완료했습니다."
+  "downloadUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5/BMA_OWL_0.3.0-beta5_arm64.apk",
+  "sizeBytes": 68014468,
+  "sha256": "0b1013fb2115a1ece9cb5cf7ab9e8279c8857885a4de3cf94c55f5aa489b67ed",
+  "sourceUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5/BMA_OWL_0.3.0-beta5_Source.zip",
+  "sourceSha256": "d7df6857833c6bd9e21c9f75d5d7e1e16dcd960e5bfb5112deab99a881b649cf",
+  "publishedAt": "2026-12-06T03:51:07.386639+00:00",
+  "releaseNotes": "밤울 (BMA OWL) 0.3.0-beta5\n• 별밤 테마와 밤울 아이콘\n• 기본1×/1×, 오버레이OFF, 기존 게임별 설정 유지\n• 드라이버6종 선택과 외부ZIP 추가\n• 최대4K급 배율 통합/개별 조절\n• 리패치 폴더 선택, VitaCheat 관리, 노리/코쿤 바로 실행\n• L2 측정 단축키 제거 유지, 일반 L2 게임 입력 유지\n\n현재 기기에서 킬존은30FPS 목표의 예외입니다. 기기·게임별 성능 차이가 있습니다.\n기존 앱을 지우지 말고 다운로드 및 설치를 누르세요. 마지막 확인은 Android 화면에서 합니다."
 }

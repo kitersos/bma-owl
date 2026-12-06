@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "applicationId": "org.vita3kplus.duolitegr",
   "channel": "beta",
-  "versionCode": 140054,
-  "versionName": "0.3.0-beta5",
+  "versionCode": 140056,
+  "versionName": "0.3.0-beta5.1",
   "minSdk": 28,
-  "downloadUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5/BMA_OWL_0.3.0-beta5_arm64.apk",
-  "sizeBytes": 68014468,
-  "sha256": "0b1013fb2115a1ece9cb5cf7ab9e8279c8857885a4de3cf94c55f5aa489b67ed",
-  "sourceUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5/BMA_OWL_0.3.0-beta5_Source.zip",
-  "sourceSha256": "d7df6857833c6bd9e21c9f75d5d7e1e16dcd960e5bfb5112deab99a881b649cf",
-  "publishedAt": "2026-12-06T03:51:07.386639+00:00",
-  "releaseNotes": "밤울 (BMA OWL) 0.3.0-beta5\n• 별밤 테마와 밤울 아이콘\n• 기본1×/1×, 오버레이OFF, 기존 게임별 설정 유지\n• 드라이버6종 선택과 외부ZIP 추가\n• 최대4K급 배율 통합/개별 조절\n• 리패치 폴더 선택, VitaCheat 관리, 노리/코쿤 바로 실행\n• L2 측정 단축키 제거 유지, 일반 L2 게임 입력 유지\n\n현재 기기에서 킬존은30FPS 목표의 예외입니다. 기기·게임별 성능 차이가 있습니다.\n기존 앱을 지우지 말고 다운로드 및 설치를 누르세요. 마지막 확인은 Android 화면에서 합니다."
+  "downloadUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5/BMA_OWL_0.3.0-beta5.1_arm64.apk",
+  "sizeBytes": 68019300,
+  "sha256": "e0d32af22f6c706f9d6425adc2df059a626c193653e9f351cc3449b33db6d413",
+  "sourceUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5/BMA_OWL_0.3.0-beta5.1_Source.zip",
+  "sourceSha256": "446af59bc8f99d2d2bcbb173bb572247cc9354e324600d1259cc5e542ebb1913",
+  "publishedAt": "2026-12-06T04:58:20.572850+00:00",
+  "releaseNotes": "밤울 (BMA OWL) 0.3.0-beta5.1\n• 해상도·셰이더를0.01배 단위로 세부 조절\n• 숫자 직접 입력과 슬라이더,0.01/0.05/0.10 조절 간격 선택\n• 각각 조절에서 셰이더 항목을 바로 표시\n• 기존1배 기본값·게임별 설정·드라이버 선택 유지\n• L2 측정 기능 제거 상태 유지\n\n앱 업데이트로 전달하는 소규모 개선판입니다. 설치 확인은 Android 화면에서 진행합니다."
 }

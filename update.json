@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "applicationId": "org.vita3kplus.duolitegr",
   "channel": "beta",
-  "versionCode": 140059,
-  "versionName": "0.3.0-beta5.3",
+  "versionCode": 140063,
+  "versionName": "0.3.0-beta5.4",
   "minSdk": 28,
-  "downloadUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.3/BMA_OWL_0.3.0-beta5.3_arm64.apk",
-  "sizeBytes": 71513951,
-  "sha256": "01bd76e6ce6002dae2729d37b4ca7834655b0f65f6e5f4084e9a1d1a92250154",
-  "sourceUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.3/BMA_OWL_0.3.0-beta5.3_Source.zip",
-  "sourceSha256": "cbde0a49a6fd80a737c1736832ab8c298b33e45e8111a40672a1e956ff30fb9b",
-  "publishedAt": "2026-12-08T15:00:33.695453+00:00",
-  "releaseNotes": "밤울 (BMA OWL) 0.3.0-beta5.3\n• 레트로이드 플스 기본 키 배치 수정\n• 게임별 버튼·스틱 축 저장\n• 언어가 빠진 이전 게임 설정의 메인 언어 상속 수정\n• Bones Stable 1.2 기본 탑재와 기기별 드라이버 설명서\n• 실험 AOT 자동 활성화 차단\n\n신옥탑 PCSH10043 진행 정지 등 일부 호환 문제는 남아 있습니다. 앱을 지우지 말고 다운로드 후 Android 설치를 확인하세요."
+  "downloadUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.4/BAM_OWL_0.3.0-beta5.4_arm64.apk",
+  "sizeBytes": 72298615,
+  "sha256": "a6270a9197a86791cac795bb4ffb403e38c91dd079dc4b1a944ebb90bb937815",
+  "sourceUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.4/BAM_OWL_0.3.0-beta5.4_Source.zip",
+  "sourceSha256": "6c825f3a565751d60197d9611d614bbd7c0f7f44776918d80f14108a6981e00d",
+  "publishedAt": "2026-12-09T07:36:15.202264+00:00",
+  "releaseNotes": "밤울 (BAM OWL) 0.3.0-beta5.4\n• 하단 PDF·그림·웹 공략·유튜브\n• 그림 여러 장/폴더와 게임별 저장\n• 온라인 치트 검색·다운로드\n• 동의 후 오류 자동 보고\n\nPC 검사123개 통과. 실제 영상 재생·프레임 영향·게임 내 치트 효과는 추가 확인이 필요합니다. 기존 앱을 지우지 말고 업데이트하세요."
 }

@@ -3,7 +3,7 @@
 별이 빛나는 밤, 보라색 부엉이 밤울과 함께하는 Android PS Vita 에뮬레이터 베타입니다.
 기존 밤꽃vita의 새 이름이며, Vita3K/Vita3K+를 기반으로 원 프로젝트와 의존성의 저작권·라이선스를 유지합니다.
 
-**[APK·대응 전체 소스 다운로드](https://github.com/kitersos/bma-owl/releases/tag/v0.3.0-beta5.4)** · [전체 릴리스](https://github.com/kitersos/bma-owl/releases) · [한국어 사용 안내](https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.4/BAM_OWL_Manual_ko_beta5.4.txt)
+**[APK·대응 전체 소스 다운로드](https://github.com/kitersos/bma-owl/releases/tag/v0.3.0-beta5.5)** · [전체 릴리스](https://github.com/kitersos/bma-owl/releases) · [한국어 사용 안내](https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.5/BAM_OWL_Manual_ko_beta5.5.txt)
 
 ## 설치와 업데이트
 
@@ -13,7 +13,20 @@ beta4에서는 홈 우측 메뉴 → 업데이트 안내 → 다운로드 및 �
 처음 한 번 이 앱의 설치 출처 허용이 필요할 수 있고 마지막 설치 확인은 Android 화면에서 진행합니다.
 업데이트 기능이 없는 오래된 버전은 APK를 한 번 덮어 설치하세요. Android9(API28) 이상 ARM64용입니다.
 
-## beta5.4 변경과 확인 범위
+## beta5.5 변경과 확인 범위
+
+- 초기 설정에서 설치용 Vita 저장소와 롬 원본 폴더를 따로 선택. 매 설치 때 대상 폴더 재확인·변경·취소.
+- 초기 GPU 화면에서 외부 드라이버 ZIP 추가와 기본 GPU 선택.
+- 새 게임은 기본 GPU를 계속 상속하며 직접 선택한 게임은 독립 사용. 이전 게임별 GPU는 보존.
+- 메인 설정의 ‘기본 GPU를 모든 게임에 적용’은 별도 확인 후 실행하고 XML을 백업. 다른 게임 설정 유지.
+- PKG와 보유한 work.bin/RIF/zRIF의 전체 콘텐츠 ID 대조. 본편·DLC·지역 불일치 시 재선택 안내. 온라인 라이선스 다운로드 없음.
+- PKG 읽기·쓰기 오류 처리와 기본 게임/DLC 교체 절차 보강. 백버튼 메뉴의 포커스·패드 방향키/스틱·확인/닫기 입력 보강.
+- PC 검사 **139개 통과**. 실제 SD 설치·PKG 전체 복호화·재시작 유지·물리 패드 검증은 남아 있습니다. 새 프레임 상승이나 모든 호환 문제 해결을 주장하지 않습니다.
+- 기존 저장소를 고를 때는 `ux0`의 상위 폴더를 선택합니다. 위치 변경 시 기존 게임·펌웨어·세이브는 자동 이동하지 않습니다.
+
+[초기 설정·설치·GPU 안내](BAM_OWL_Setup_Install_ko.txt) · [전체 사용 안내](BAM_OWL_Manual_ko.txt)
+
+## 이전 beta5.4 변경과 당시 확인
 
 - 하단 성능 / PDF / 그림 / 웹 공략 / 유튜브 전환. 게임별 파일·주소와 마지막 위치 기억.
 - JPG/JPEG/JFIF·PNG·WebP·GIF·BMP·ICO, 여러 장 또는 폴더 가져오기, 숫자 순 정렬·확대·스크롤.
@@ -29,7 +42,7 @@ beta4에서는 홈 우측 메뉴 → 업데이트 안내 → 다운로드 및 �
 ## 기본 기능 (beta5.3에서 유지)
 
 - 밤울 아이콘과 별밤 테마, 버블형 게임 목록·듀얼 화면·컨트롤러 조작.
-- 게임별 독립 설정. 처음에만 메인 설정을 복사하며 기존 게임 프로필을 덮어쓰지 않습니다.
+- 게임별 설정. GPU는 beta5.5의 기본값 상속/개별 선택 규칙을 따르며 나머지 기존 게임 설정은 유지합니다.
 - 기본 해상도1×·셰이더1×. 새 설치의 화면 버튼/FPS 오버레이는 꺼짐이며 직접 변경할 수 있습니다.
 - 배율 통합 또는 개별 조절,0.01× 단계와 선택 버튼, 최대3840×2176의4K급 렌더링.
 - Adreno4종: Qualcomm863.1 / Turnip27 R3 / TurnipZ0.5.0 / Bones Stable1.2.

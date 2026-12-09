@@ -1,4 +1,6 @@
-밤울 (BMA OWL) — 기기별 GPU 드라이버 받기와 적용
+BAM OWL beta5.4: 기본 드라이버는 beta5.3의 7종과 동일합니다. 이번 업데이트는 새 드라이버 성능 개선을 주장하지 않습니다.
+
+밤울 (BAM OWL) — 기기별 GPU 드라이버 받기와 적용
 0.3.0-beta5.3 · 2026-12-08 확인
 공식 앱: https://github.com/kitersos/bma-owl
 

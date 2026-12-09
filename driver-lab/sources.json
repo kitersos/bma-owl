@@ -1,0 +1,26 @@
+{
+  "mesa": {
+    "source_url": "https://archive.mesa3d.org/mesa-26.3.1.tar.xz",
+    "sha256": "4e4e438eac7b840a9383988cbb7c08dad8041da544b9319fc26d319fa7348961",
+    "bytes": 91661844,
+    "checked_at": "2026-12-09T10:51:08.333469+00:00",
+    "reviewed_files": {
+      "VERSION": "e35f85db6458a3e4736f050ff42d720b39bbff9debe6b50c11e753b3ac2ecc3d",
+      "src/freedreno/vulkan/tu_autotune.cc": "36a16a2dccaa3e877d2e7d13d35b7667d40dd36b189298993e4008c0644baa6c",
+      "src/freedreno/vulkan/tu_device.cc": "6bc4c86471133143069c87b5726af611710e73da7aeb4f0ffd48d03f879e8ef9",
+      "src/freedreno/common/freedreno_devices.py": "2a2a4d331630b10b30dbb43880d7785e6439eab3866ef89fc2527bb933f0f4a1",
+      "src/freedreno/ir3/ir3_nir.c": "02f800013205cb89672f0b24e8d6aa8db559ceb9a1053151adfc599659954705",
+      "meson.build": "c15a4887df4bed58e49665a0a9b967ddc6e0a7d36f5ea25b5b63a4e78ad017bc"
+    }
+  },
+  "ndk": {
+    "version": "29.0.14206865",
+    "url": "https://dl.google.com/android/repository/android-ndk-r29-linux.zip",
+    "sha1": "87e2bb7e9be5d6a1c6cdf5ec40dd4e0c6d07c30b",
+    "bytes": 783549481
+  },
+  "original_build": "Bones Stable1.2 -O3 -mtune=cortex-x3",
+  "target": "Retroid Pocket Duo Lite / A73+A53 / Adreno610",
+  "device_tested": false,
+  "public_app_feed_changed": false
+}

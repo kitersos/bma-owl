@@ -1,0 +1,141 @@
+BAM OWL beta5.4: 기본 드라이버는 beta5.3의 7종과 동일합니다. 이번 업데이트는 새 드라이버 성능 개선을 주장하지 않습니다.
+
+밤울 (BAM OWL) — 기기별 GPU 드라이버 받기와 적용
+0.3.0-beta5.3 · 2026-12-08 확인
+공식 앱: https://github.com/kitersos/bma-owl
+
+1. 먼저 내 기기의 GPU를 확인하세요
+
+앱 설정 → 상세 설정 → 그래픽에서 시스템 GPU와 드라이버 목록을 확인합니다.
+기기 이름보다 GPU 종류와 Android 버전이 중요합니다.
+
+기기 / GPU                         시작할 드라이버 / 비교 후보
+────────────────────────────────────────────────────────
+Retroid Pocket Duo Lite / Adreno 610
+  Qualcomm 863.1로 시작. Turnip 27 R3와 Bones Stable 1.2는 게임별 비교 후보.
+
+Retroid Pocket 4 Pro / Mali-G77
+  시스템 기본 또는 PanVK faux123 1.1.7로 시작.
+  PanVK faux123 1.1.9, FristOneRR 3.7.0도 게임별 비교 가능.
+  Qualcomm·Turnip·Bones는 이 기기의 Mali GPU용이 아닙니다.
+
+Adreno 650 / Snapdragon 865·870 계열
+  시스템 기본과 Turnip을 비교. TurnipZ 0.5.0, Bones Stable도 비교 후보.
+
+Adreno 740 / Snapdragon 8 Gen 2 계열
+  시스템 기본과 Turnip을 비교. TurnipZ 0.5.0, Bones Stable도 비교 후보.
+
+다른 Adreno 6xx·7xx·8xx
+  시스템 기본으로 시작하고, 배포 글에 내 GPU가 명시된 ZIP만 선택.
+  TurnipZ 0.5.0은 Adreno 8xx를 지원하지 않는다고 개발자가 안내합니다.
+  Bones 동봉본은 Android 13 이상이며 지원 GPU 목록을 따릅니다.
+
+다른 Mali / Dimensity·Exynos·Unisoc 일부 기기
+  우선 시스템 기본. PanVK는 GPU 모델과 mali_kbase 커널 호환성도 필요합니다.
+  앱에 후보가 표시된다는 사실만으로 모든 기기·게임이 검증된 것은 아닙니다.
+  faux123은 RP4 Pro, GameForce Ace, Pixel 7, RG556용 통합 패키지를 안내합니다.
+
+Xclipse·PowerVR 또는 목록에 없는 GPU
+  시스템 기본을 사용하세요. Adreno용 ZIP을 선택해도 GPU가 바뀌지 않습니다.
+
+2. 앱에 들어 있는 드라이버를 먼저 사용하기
+
+추가 다운로드 없이 아래 ZIP이 앱에 동봉되어 있습니다.
+지원 GPU·Android 조건에 맞는 항목만 자동 준비되며, 선택은 사용자가 합니다.
+
+Adreno:
+  Qualcomm 863.1 / Turnip 27.0.0 R3 / TurnipZ 0.5.0 / Bones Stable 1.2
+Mali:
+  PanVK faux123 1.1.7 / 1.1.9 / PanVK FristOneRR 3.7.0
+
+메인 설정 → 상세 설정 → 그래픽 → 사용자 GPU 드라이버에서 선택하고 저장합니다.
+처음 여는 게임은 메인 설정을 복사합니다. 이미 설정이 생긴 게임은 독립적입니다.
+기존 게임을 바꾸려면 게임 버블 길게 누르기 → 게임 설정 → 그래픽에서 고르세요.
+게임 중 메뉴의 게임 설정에서도 선택할 수 있습니다.
+드라이버를 바꾼 뒤에는 해당 게임을 완전히 종료하고 다시 실행해야 적용됩니다.
+
+3. 새 버전을 직접 다운로드하기
+
+아래 개발자 GitHub의 Releases → 원하는 버전 → Assets를 엽니다.
+Source code.zip이 아니라 드라이버 ZIP을 받으세요.
+다운로드한 드라이버 ZIP은 풀지 말고 앱에서 그대로 선택합니다.
+
+Qualcomm / 일반 Turnip:
+  https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases
+  동봉 Qualcomm 기준본:
+  https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v863.1
+  동봉 Turnip 27 R3의 배포 글:
+  https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v40
+
+TurnipZ:
+  https://github.com/AlexSanz0902/turnip-sd865-z/releases
+  동봉본은 0.5.0. 주 시험 GPU는 Adreno 650·740입니다.
+  개발자가 공개한 다른 에뮬레이터 성능 향상 수치는 밤울의 측정값이 아닙니다.
+
+Bones Turnip:
+  https://github.com/aedurappa/BonesTurnipDriver/releases
+  이 베타는 제공받은 CemuBones Stable 1.2 스냅샷을 동봉합니다.
+  인터넷 배포본과 이름이 비슷해도 파일·튜닝이 같다고 가정하지 마세요.
+
+PanVK faux123:
+  https://github.com/faux123/panvk-faux123-driver-rp4pro/releases
+  panvk_faux123_<버전>.adpkg.zip 형태를 받으세요.
+  기준본: https://github.com/faux123/panvk-faux123-driver-rp4pro/releases/tag/v1.1.7
+  비교본: https://github.com/faux123/panvk-faux123-driver-rp4pro/releases/tag/v1.1.9
+
+PanVK FristOneRR:
+  https://github.com/FristOneRR/FristOneRR-Panvk-Driver/releases
+  동봉본은 PanVK-FristOneRR-V.3.7.0.zip입니다.
+
+받은 ZIP 적용 순서:
+  ① 게임 종료 → 설정 → 상세 설정 → 그래픽
+  ② 사용자 GPU 드라이버의 설치/추가 항목 → 다운로드한 ZIP 선택
+  ③ 목록에서 설치한 드라이버 선택 → 저장
+  ④ 사용할 게임의 게임 설정에서도 같은 드라이버 선택 → 저장
+  ⑤ 게임 다시 실행
+
+Android 자체 드라이버를 교체하는 방식이 아닙니다. 이 앱 안에서만 로드합니다.
+파일을 풀어 시스템 폴더에 복사하거나 루팅할 필요가 없습니다.
+설치 실패 시 ZIP의 Android 최소 버전·GPU·패키지 형식을 확인하세요.
+
+4. 화면이 안 나오거나 느리면
+
+같은 세이브·같은 장면·같은 해상도/셰이더 배수로 비교하세요.
+제목 화면의 높은 FPS보다 실제 이동·전투·영상·메뉴의 정상 동작이 중요합니다.
+드라이버 변경 전의 설정을 기록한 뒤 한 항목씩 바꾸면 비교하기 쉽습니다.
+화면 깨짐·검은 화면은 시스템 기본 또는 이전에 정상 동작한 드라이버로 되돌려 보세요.
+
+이번 Duo Lite 시험에서:
+  - 그라비티 러쉬(PCSA00011)는 Qualcomm 863.1을 기준으로 실제 전투를 확인했습니다.
+    Bones가 이 게임에서 더 빠르지는 않았습니다. 1×/1× 안정 30FPS 달성은 아닙니다.
+  - 오메가 라비린스 Z(PCSH10044)는 Bones + 메모리 매핑 '사용 안 함'에서
+    영상과 한국어 대화 표시를 확인했습니다. 다른 게임에 일괄 적용하지 마세요.
+    본편 전체와 장시간 안정성은 미검증입니다.
+  - 신옥탑 메리스켈터(PCSH10043)는 한국어 제목 이후 진행 정지가 남아 있습니다.
+    한국어 제목 표시를 본편 플레이 가능으로 해석하면 안 됩니다.
+  - 킬존 같은 고부하 게임은 Duo Lite에서 원활한 구동을 보장하지 않습니다.
+
+한국어가 선택되지 않으면 게임 설정 → 시스템 → 언어를 한국어로 저장하고 재실행하세요.
+이번 버전은 언어가 빠진 옛 게임 설정이 메인 언어를 제대로 이어받도록 수정했습니다.
+명시적으로 다른 언어를 저장한 게임 설정은 유지됩니다.
+외부 SD의 모든 게임 호환 문제가 해결된 버전은 아닙니다.
+
+5. 버튼과 업데이트
+
+레트로이드 내장 패드는 물리 위치 기준으로 위=△, 오른쪽=○, 아래=×, 왼쪽=□입니다.
+0.3.0-beta5.3은 입력 단계에서 위치를 바로잡아 옵션의 기본 키 배치를 유지합니다.
+게임 중 메뉴 → 컨트롤러에서 '이 게임' 또는 '메인 설정'을 선택해 변경·저장합니다.
+'기본 키 배치로'를 누른 뒤 저장하면 버튼과 축이 기본값으로 돌아갑니다.
+기존의 정확한 4버튼 교환 우회 설정은 레트로이드에서 한 번 정리해 이중 교환을 막습니다.
+별도로 만든 다른 사용자 배치는 보존합니다. 외부 패드는 기존 표준 배치를 사용합니다.
+
+앱 업데이트 확인 → 다운로드 → Android 설치 확인으로 업데이트합니다.
+앱을 삭제할 필요가 없습니다. Android 설치 확인은 사용자가 눌러야 합니다.
+앱 자동 확인을 꺼 둔 사용자는 업데이트 메뉴에서 수동으로 확인하세요.
+
+확인한 개발자 자료:
+  https://github.com/StevenMXZ/Adreno-Tools-Drivers
+  https://github.com/AlexSanz0902/turnip-sd865-z
+  https://github.com/aedurappa/BonesTurnipDriver
+  https://github.com/faux123/panvk-faux123-driver-rp4pro
+  https://github.com/FristOneRR/FristOneRR-Panvk-Driver/releases

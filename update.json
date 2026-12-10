@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "applicationId": "org.vita3kplus.duolitegr",
   "channel": "beta",
-  "versionCode": 140065,
-  "versionName": "0.3.0-beta5.6",
+  "versionCode": 140066,
+  "versionName": "0.3.0-beta5.7",
   "minSdk": 28,
-  "downloadUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.6/BAM_OWL_0.3.0-beta5.6_arm64.apk",
-  "sizeBytes": 72371079,
-  "sha256": "fa0dd04ea120d9aa9cf10384cbd1f38c848edfebe887b8c6ca8e419eebeb517f",
-  "sourceUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.6/BAM_OWL_0.3.0-beta5.6_Source.zip",
-  "sourceSha256": "191a0b93ae43d5657c8b4a8ea2ad43f6401daaec96b220a8bcf33b4ee50cc1fc",
-  "publishedAt": "2026-12-10T13:17:02.424796+00:00",
-  "releaseNotes": "밤울 (BAM OWL) 0.3.0-beta5.6\n• MaiDump 자동 판별·원본 eboot 검증과 복원\n• 검증된 Vitamin 호환 변환(실험)\n• 복호화된 덤프 오판·ARM ELF 경로 보강\n• ZIP/VPK 설치 실패 시 기존 게임 보존·구체적 실패 이유 표시\n\n모든 Vitamin 변형·게임 구동 보장은 아닙니다. PC 검사142개와 변환/복구 검사 통과. 실제 게임 설치·실행은 실기 확인이 필요합니다. 7z는 먼저 풀어 주세요. 기존 앱을 지우지 말고 업데이트하세요."
+  "downloadUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.7/BAM_OWL_0.3.0-beta5.7_arm64.apk",
+  "sizeBytes": 76593446,
+  "sha256": "f6447852938b8fbba0ed28f685e98d67267e32a857389ee23f1c05b2b2e46240",
+  "sourceUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.7/BAM_OWL_0.3.0-beta5.7_Source.zip",
+  "sourceSha256": "42a5bde56e63bce48fd387a0415460dbc56c8b676fbf797592a84656ef0ae858",
+  "publishedAt": "2026-12-10T13:43:34.142759+00:00",
+  "releaseNotes": "밤울 (BAM OWL) 0.3.0-beta5.7\n• Malisx2 0.7.0 공식 Android ZIP 기본 동봉\n• 지원 Mali/Immortalis·API29 이상에서 선택 가능\n• 기존 기본 GPU와 게임별 선택 유지\n• 드라이버별 지원 모델 판별 보강\n\nPC 검사145개 통과. 밤울 실기 구동·프레임은 미검증입니다. RP4 Pro의 Mali-G77은 대상이며 Duo Lite의 Adreno는 대상이 아닙니다. 업데이트 후 그래픽에서 선택·저장하고 게임을 다시 실행하세요. 기존 앱을 지우지 마세요."
 }

@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "applicationId": "org.vita3kplus.duolitegr",
   "channel": "beta",
-  "versionCode": 140064,
-  "versionName": "0.3.0-beta5.5",
+  "versionCode": 140065,
+  "versionName": "0.3.0-beta5.6",
   "minSdk": 28,
-  "downloadUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.5/BAM_OWL_0.3.0-beta5.5_arm64.apk",
-  "sizeBytes": 72343567,
-  "sha256": "5160b1451296e561219aeb6169c9ddc05186e8f67c27444439a0165bfecc0b3c",
-  "sourceUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.5/BAM_OWL_0.3.0-beta5.5_Source.zip",
-  "sourceSha256": "fac91b75e033d781b440928b8068f9250cf86be9bbbd91c3f822dff4debeb695",
-  "publishedAt": "2026-12-09T13:45:04.437658+00:00",
-  "releaseNotes": "밤울 (BAM OWL) 0.3.0-beta5.5\n• 초기 저장소·롬 폴더와 매 설치 위치 확인\n• 초기 외부 GPU ZIP·기본값/게임별 선택·확인 후 일괄 적용\n• 보유 라이선스와 PKG 콘텐츠 ID 대조\n• 패드 메뉴 포커스·방향키/스틱·확인/닫기 보강\n\nPC 검사139개 통과. 실제 SD·PKG 전체 설치·물리 패드는 추가 확인이 필요합니다. 기존 앱을 지우지 말고 업데이트하세요. 저장소 변경은 기존 파일을 자동 이동하지 않습니다."
+  "downloadUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.6/BAM_OWL_0.3.0-beta5.6_arm64.apk",
+  "sizeBytes": 72371079,
+  "sha256": "fa0dd04ea120d9aa9cf10384cbd1f38c848edfebe887b8c6ca8e419eebeb517f",
+  "sourceUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.6/BAM_OWL_0.3.0-beta5.6_Source.zip",
+  "sourceSha256": "191a0b93ae43d5657c8b4a8ea2ad43f6401daaec96b220a8bcf33b4ee50cc1fc",
+  "publishedAt": "2026-12-10T13:17:02.424796+00:00",
+  "releaseNotes": "밤울 (BAM OWL) 0.3.0-beta5.6\n• MaiDump 자동 판별·원본 eboot 검증과 복원\n• 검증된 Vitamin 호환 변환(실험)\n• 복호화된 덤프 오판·ARM ELF 경로 보강\n• ZIP/VPK 설치 실패 시 기존 게임 보존·구체적 실패 이유 표시\n\n모든 Vitamin 변형·게임 구동 보장은 아닙니다. PC 검사142개와 변환/복구 검사 통과. 실제 게임 설치·실행은 실기 확인이 필요합니다. 7z는 먼저 풀어 주세요. 기존 앱을 지우지 말고 업데이트하세요."
 }

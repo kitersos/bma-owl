@@ -3,7 +3,7 @@
 별이 빛나는 밤, 보라색 부엉이 밤울과 함께하는 Android PS Vita 에뮬레이터 베타입니다.
 기존 밤꽃vita의 새 이름이며, Vita3K/Vita3K+를 기반으로 원 프로젝트와 의존성의 저작권·라이선스를 유지합니다.
 
-**[APK·대응 전체 소스 다운로드](https://github.com/kitersos/bma-owl/releases/tag/v0.3.0-beta5.6)** · [전체 릴리스](https://github.com/kitersos/bma-owl/releases) · [한국어 사용 안내](https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.5/BAM_OWL_Manual_ko_beta5.5.txt)
+**[APK·대응 전체 소스 다운로드](https://github.com/kitersos/bma-owl/releases/tag/v0.3.0-beta5.7)** · [전체 릴리스](https://github.com/kitersos/bma-owl/releases) · [한국어 사용 안내](https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.5/BAM_OWL_Manual_ko_beta5.5.txt)
 
 ## 설치와 업데이트
 
@@ -13,7 +13,19 @@ beta4에서는 홈 우측 메뉴 → 업데이트 안내 → 다운로드 및 �
 처음 한 번 이 앱의 설치 출처 허용이 필요할 수 있고 마지막 설치 확인은 Android 화면에서 진행합니다.
 업데이트 기능이 없는 오래된 버전은 APK를 한 번 덮어 설치하세요. Android9(API28) 이상 ARM64용입니다.
 
-## beta5.6 덤프 설치 호환성
+## beta5.7 Malisx2 0.7.0 기본 동봉
+
+- 공식 Android Malisx2 0.7.0 ZIP을 원본 그대로 APK에 동봉. 기존 7종과 함께 총 8종.
+- Android 10/API29 이상·지원 Mali/Immortalis 모델에만 자동 준비하며 기존 기본 GPU·게임별 선택 유지.
+- RP4 Pro의 Mali-G77은 선택 대상. Duo Lite의 Adreno 610 및 다른 Qualcomm GPU용 드라이버는 아닙니다.
+- 기존 PanVK의 모델 범위는 유지하고 새 패키지에 별도 지원 모델 목록을 적용.
+- PC 검사 **145개 통과**. 공식 ZIP·SO 해시와 메타데이터, ARM64·16KB ELF 정렬·동봉 자산 확인.
+- **밤울에서 실제 게임 구동과 프레임은 이번 버전에서 실기 미검증입니다.** Arm kbase 커널 등 조건도 필요합니다.
+- 게임 종료 → 설정 → 상세 설정 → 그래픽 → 사용자 GPU 드라이버에서 선택·저장 후 재실행.
+
+[Malisx2 안내](BAM_OWL_Malisx2_0.7.0_ko.txt) · [기기별 드라이버 안내](BAM_OWL_Driver_Guide_ko.txt) · [공식 드라이버 배포](https://github.com/bmdhacks/malisx2/releases/tag/v0.7.0)
+
+## 이전 beta5.6 덤프 설치 호환성
 
 - MaiDump 부팅 코드 판별과 같은 모듈의 원본 eboot 검증·복원.
 - 검증된 Vitamin 부팅 코드 호환 변환 **실험 지원**. 모든 변형·게임의 실행을 보장하지 않습니다.

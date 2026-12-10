@@ -3,7 +3,7 @@
 별이 빛나는 밤, 보라색 부엉이 밤울과 함께하는 Android PS Vita 에뮬레이터 베타입니다.
 기존 밤꽃vita의 새 이름이며, Vita3K/Vita3K+를 기반으로 원 프로젝트와 의존성의 저작권·라이선스를 유지합니다.
 
-**[APK·대응 전체 소스 다운로드](https://github.com/kitersos/bma-owl/releases/tag/v0.3.0-beta5.7)** · [전체 릴리스](https://github.com/kitersos/bma-owl/releases) · [한국어 사용 안내](https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.5/BAM_OWL_Manual_ko_beta5.5.txt)
+**[APK·대응 전체 소스 다운로드](https://github.com/kitersos/bma-owl/releases/tag/v0.3.0-beta5.8)** · [전체 릴리스](https://github.com/kitersos/bma-owl/releases) · [한국어 사용 안내](https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.5/BAM_OWL_Manual_ko_beta5.5.txt)
 
 ## 설치와 업데이트
 
@@ -13,7 +13,17 @@ beta4에서는 홈 우측 메뉴 → 업데이트 안내 → 다운로드 및 �
 처음 한 번 이 앱의 설치 출처 허용이 필요할 수 있고 마지막 설치 확인은 Android 화면에서 진행합니다.
 업데이트 기능이 없는 오래된 버전은 APK를 한 번 덮어 설치하세요. Android9(API28) 이상 ARM64용입니다.
 
-## beta5.7 Malisx2 0.7.0 기본 동봉
+## beta5.8 work.bin 검사 오류 수정
+
+- 정상 work.bin/RIF도 ‘해석할 수 없음’으로 거부하던 앱 오류 수정. 기존 변환기가 붙인 줄바꿈을 ID 검사가 거부한 문제를 재현했습니다.
+- 파일 변환·자동 검색·직접 zRIF 입력·저장에 공통 검사 적용. 줄바꿈·공백과 올바른 긴 변환 결과 처리.
+- 크기·손상·전체 콘텐츠 ID 불일치 검사는 유지. 잘못된 라이선스만 다시 선택할 수 있고 오류를 같은 선택 창에 표시.
+- 앱 검사 **147개**, 네이티브 변환·오류 입력 검사 **1,337개 통과**. 보유 work.bin 두 개 원본 일치·PFS 라이선스 디코더 호환 확인.
+- **제보된 게임 전체 PKG 설치·실행은 실기 미검증**입니다. 기존 8종 드라이버·게임별 선택·서명 유지.
+
+[work.bin 오류 수정 안내](BAM_OWL_workbin_fix_ko.txt) · [beta5.8 APK·대응 전체 소스](https://github.com/kitersos/bma-owl/releases/tag/v0.3.0-beta5.8)
+
+## 이전 beta5.7 Malisx2 0.7.0 기본 동봉
 
 - 공식 Android Malisx2 0.7.0 ZIP을 원본 그대로 APK에 동봉. 기존 7종과 함께 총 8종.
 - Android 10/API29 이상·지원 Mali/Immortalis 모델에만 자동 준비하며 기존 기본 GPU·게임별 선택 유지.

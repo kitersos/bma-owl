@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "applicationId": "org.vita3kplus.duolitegr",
   "channel": "beta",
-  "versionCode": 140067,
-  "versionName": "0.3.0-beta5.8",
+  "versionCode": 140068,
+  "versionName": "0.3.0-beta5.9",
   "minSdk": 28,
-  "downloadUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.8/BAM_OWL_0.3.0-beta5.8_arm64.apk",
-  "sizeBytes": 76594582,
-  "sha256": "945652a5180c9ffd94870344ff966ffad5c3dd48c84f63a1fe638e245c4ad401",
-  "sourceUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.8/BAM_OWL_0.3.0-beta5.8_Source.zip",
-  "sourceSha256": "c4509b0b6a83a811e1a02e04cb2c14422b3dc3387caf4f19e2c0f809ad3f65c2",
-  "publishedAt": "2026-12-10T15:28:55.028700+00:00",
-  "releaseNotes": "밤울 (BAM OWL) 0.3.0-beta5.8\n• 정상 work.bin이 ‘해석할 수 없음’으로 거부되는 오류 수정\n• 줄바꿈·공백과 정상적인 긴 zRIF 처리\n• PKG를 유지한 채 라이선스 재선택·오류 안내\n• 기존 Malisx2 포함 8종 드라이버와 선택 유지\n\n앱 검사147개·네이티브 검사1337개 통과. 실제 게임 전체 설치는 추가 확인이 필요합니다. 기존 앱을 삭제하지 말고 업데이트한 뒤 같은 PKG/work.bin으로 다시 확인하세요."
+  "downloadUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.9/BAM_OWL_0.3.0-beta5.9_arm64.apk",
+  "sizeBytes": 76595050,
+  "sha256": "2498bbe63809dd2f8868d385f633a26845429e8cbcc7c817e6a32b0c05b42925",
+  "sourceUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.9/BAM_OWL_0.3.0-beta5.9_Source.zip",
+  "sourceSha256": "f646f93f89f9ed4ae7ea8e7654fefd4e6344ef6b167db7061665bbf175e88a18",
+  "publishedAt": "2026-12-10T16:28:11.966245+00:00",
+  "releaseNotes": "밤울 (BAM OWL) 0.3.0-beta5.9\n• 게임 길게 누르기 메뉴가 화면 아래로 잘리던 문제 수정\n• 삭제 하위 메뉴에도 화면 높이 맞춤·세로 스크롤 적용\n• 스크롤해도 게임 제목은 위에 고정\n\nPC 검사149개 통과. 제보 기기에서의 실기 확인은 추가로 필요합니다.\n기존 앱을 삭제하지 말고 업데이트하세요."
 }

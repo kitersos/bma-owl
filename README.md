@@ -3,7 +3,7 @@
 별이 빛나는 밤, 보라색 부엉이 밤울과 함께하는 Android PS Vita 에뮬레이터 베타입니다.
 기존 밤꽃vita의 새 이름이며, Vita3K/Vita3K+를 기반으로 원 프로젝트와 의존성의 저작권·라이선스를 유지합니다.
 
-**[APK·대응 전체 소스 다운로드](https://github.com/kitersos/bma-owl/releases/tag/v0.3.0-beta5.5)** · [전체 릴리스](https://github.com/kitersos/bma-owl/releases) · [한국어 사용 안내](https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.5/BAM_OWL_Manual_ko_beta5.5.txt)
+**[APK·대응 전체 소스 다운로드](https://github.com/kitersos/bma-owl/releases/tag/v0.3.0-beta5.6)** · [전체 릴리스](https://github.com/kitersos/bma-owl/releases) · [한국어 사용 안내](https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.5/BAM_OWL_Manual_ko_beta5.5.txt)
 
 ## 설치와 업데이트
 
@@ -13,7 +13,20 @@ beta4에서는 홈 우측 메뉴 → 업데이트 안내 → 다운로드 및 �
 처음 한 번 이 앱의 설치 출처 허용이 필요할 수 있고 마지막 설치 확인은 Android 화면에서 진행합니다.
 업데이트 기능이 없는 오래된 버전은 APK를 한 번 덮어 설치하세요. Android9(API28) 이상 ARM64용입니다.
 
-## beta5.5 변경과 확인 범위
+## beta5.6 덤프 설치 호환성
+
+- MaiDump 부팅 코드 판별과 같은 모듈의 원본 eboot 검증·복원.
+- 검증된 Vitamin 부팅 코드 호환 변환 **실험 지원**. 모든 변형·게임의 실행을 보장하지 않습니다.
+- 수동 복호화 ARM ELF 지원과 package 폴더를 근거로 복호화를 강제하던 오판 수정.
+- ZIP/VPK·폴더 덤프의 설치·변환·업데이트 병합을 임시 폴더에서 준비. 실패한 기존 설치본 보존.
+- 일부 설치 실패와 누락 원본·라이선스·미지원 유형을 결과 창에서 구분.
+- PC 앱 검사 142개 통과. 덤프 헤더·실제 보유 실행 파일 변환·잘못된 입력·설치 교체/복구 검사 완료.
+- **이번 버전은 PC 검증이며 실제 게임 설치·실행을 확인하지 못했습니다.** GPU/성능 정책 변경과 FPS 개선 주장은 없습니다.
+- 설치 형식은 ZIP/VPK입니다. 7z는 먼저 풀어 주세요. 온라인 라이선스 다운로드는 없습니다.
+
+[덤프 설치 안내](BAM_OWL_Dump_Install_ko.txt) · [beta5.6 전체 대응 소스](https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.6/BAM_OWL_0.3.0-beta5.6_Source.zip)
+
+## 이전 beta5.5 변경과 당시 확인
 
 - 초기 설정에서 설치용 Vita 저장소와 롬 원본 폴더를 따로 선택. 매 설치 때 대상 폴더 재확인·변경·취소.
 - 초기 GPU 화면에서 외부 드라이버 ZIP 추가와 기본 GPU 선택.

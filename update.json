@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "applicationId": "org.vita3kplus.duolitegr",
   "channel": "beta",
-  "versionCode": 140068,
-  "versionName": "0.3.0-beta5.9",
+  "versionCode": 140069,
+  "versionName": "0.3.0-beta5.10",
   "minSdk": 28,
-  "downloadUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.9/BAM_OWL_0.3.0-beta5.9_arm64.apk",
-  "sizeBytes": 76595050,
-  "sha256": "2498bbe63809dd2f8868d385f633a26845429e8cbcc7c817e6a32b0c05b42925",
-  "sourceUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.9/BAM_OWL_0.3.0-beta5.9_Source.zip",
-  "sourceSha256": "f646f93f89f9ed4ae7ea8e7654fefd4e6344ef6b167db7061665bbf175e88a18",
-  "publishedAt": "2026-12-10T16:28:11.966245+00:00",
-  "releaseNotes": "밤울 (BAM OWL) 0.3.0-beta5.9\n• 게임 길게 누르기 메뉴가 화면 아래로 잘리던 문제 수정\n• 삭제 하위 메뉴에도 화면 높이 맞춤·세로 스크롤 적용\n• 스크롤해도 게임 제목은 위에 고정\n\nPC 검사149개 통과. 제보 기기에서의 실기 확인은 추가로 필요합니다.\n기존 앱을 삭제하지 말고 업데이트하세요."
+  "downloadUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.10/BAM_OWL_0.3.0-beta5.10_arm64.apk",
+  "sizeBytes": 76595974,
+  "sha256": "59b64f72bae77a0fbb03a1b47e7bc88b219540225e6290bd056c7974a533e903",
+  "sourceUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.10/BAM_OWL_0.3.0-beta5.10_Source.zip",
+  "sourceSha256": "93847016429083ce7889d74deed4f4faf434144daa2862d03251750223eafac5",
+  "publishedAt": "2026-12-11T03:10:27.695298+00:00",
+  "releaseNotes": "밤울 (BAM OWL) 0.3.0-beta5.10\n• ZIP 설치 중 누락된 선택 파일을 읽다가 앱이 종료되는 문제 수정\n• Android 파일 접근 및 초기화 실패 처리 보강\n• 8GiB·ZIP64·7만 파일 PC 해제 검사와 앱 검사149개 통과\n\n실기에서 설치 완료까지의 확인은 추가로 필요합니다.\n기존 앱을 삭제하지 말고 업데이트하세요."
 }

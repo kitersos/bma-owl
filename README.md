@@ -3,7 +3,7 @@
 별이 빛나는 밤, 보라색 부엉이 밤울과 함께하는 Android PS Vita 에뮬레이터 베타입니다.
 기존 밤꽃vita의 새 이름이며, Vita3K/Vita3K+를 기반으로 원 프로젝트와 의존성의 저작권·라이선스를 유지합니다.
 
-**[APK·대응 전체 소스 다운로드](https://github.com/kitersos/bma-owl/releases/tag/v0.3.0-beta5.9)** · [전체 릴리스](https://github.com/kitersos/bma-owl/releases) · [한국어 사용 안내](https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.5/BAM_OWL_Manual_ko_beta5.5.txt)
+**[APK·대응 전체 소스 다운로드](https://github.com/kitersos/bma-owl/releases/tag/v0.3.0-beta5.10)** · [전체 릴리스](https://github.com/kitersos/bma-owl/releases) · [한국어 사용 안내](https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.5/BAM_OWL_Manual_ko_beta5.5.txt)
 
 ## 설치와 업데이트
 
@@ -13,7 +13,16 @@ beta4에서는 홈 우측 메뉴 → 업데이트 안내 → 다운로드 및 �
 처음 한 번 이 앱의 설치 출처 허용이 필요할 수 있고 마지막 설치 확인은 Android 화면에서 진행합니다.
 업데이트 기능이 없는 오래된 버전은 APK를 한 번 덮어 설치하세요. Android9(API28) 이상 ARM64용입니다.
 
-## beta5.9 메뉴 화면 맞춤
+## beta5.10 ZIP 설치 종료 오류 수정
+
+- 게임·DLC가 함께 들어 있는 ZIP 설치 중 누락된 선택 파일을 읽다가 앱이 종료되는 원인 수정.
+- 화면 초기화 전 파일 접근 및 asset manager 초기화 실패 처리 보강.
+- **8GiB 단일 파일·8GiB 이후 파일 위치·ZIP64·7만 파일 PC 해제 검사 통과**. 앱 검사 149개 통과.
+- 실제 Android 기기에서 설치 완료까지의 확인은 추가로 필요합니다.
+
+[설치 수정 안내](BAM_OWL_install_fix_ko.txt) · [beta5.10 APK·대응 전체 소스](https://github.com/kitersos/bma-owl/releases/tag/v0.3.0-beta5.10)
+
+## 이전 beta5.9 메뉴 화면 맞춤
 
 - 게임을 길게 눌렀을 때 메뉴 아래쪽이 잘려 삭제 항목에 접근하지 못하는 문제 수정.
 - 기본 메뉴와 삭제 하위 메뉴를 현재 창의 사용 가능한 높이에 맞추고 위아래 여백 확보.

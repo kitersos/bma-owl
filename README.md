@@ -3,7 +3,7 @@
 별이 빛나는 밤, 보라색 부엉이 밤울과 함께하는 Android PS Vita 에뮬레이터 베타입니다.
 기존 밤꽃vita의 새 이름이며, Vita3K/Vita3K+를 기반으로 원 프로젝트와 의존성의 저작권·라이선스를 유지합니다.
 
-**[APK·대응 전체 소스 다운로드](https://github.com/kitersos/bma-owl/releases/tag/v0.3.0-beta5.10)** · [전체 릴리스](https://github.com/kitersos/bma-owl/releases) · [한국어 사용 안내](https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.5/BAM_OWL_Manual_ko_beta5.5.txt)
+**[APK·대응 전체 소스 다운로드](https://github.com/kitersos/bma-owl/releases/tag/v0.3.0-beta5.14)** · [전체 릴리스](https://github.com/kitersos/bma-owl/releases) · [한국어 사용 안내](https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.5/BAM_OWL_Manual_ko_beta5.5.txt)
 
 ## 설치와 업데이트
 
@@ -13,7 +13,21 @@ beta4에서는 홈 우측 메뉴 → 업데이트 안내 → 다운로드 및 �
 처음 한 번 이 앱의 설치 출처 허용이 필요할 수 있고 마지막 설치 확인은 Android 화면에서 진행합니다.
 업데이트 기능이 없는 오래된 버전은 APK를 한 번 덮어 설치하세요. Android9(API28) 이상 ARM64용입니다.
 
-## beta5.10 ZIP 설치 종료 오류 수정
+## beta5.14 배속 미완성 실험 베타
+
+> **배속은 미완성 실험 기능이며 정상 작동을 보장하지 않습니다.**
+> 2~8배는 목표값입니다. 게임에 따라 소리만 빨라지고 화면 속도는 그대로일 수 있습니다.
+
+- 언더테일은 사용자 테스트에서 게임·소리 함께 가속. 실제 배속률은 미측정입니다.
+- 스펠렁키는 소리만 빨라지는 제보가 있습니다. 2D 게임 전체에 대한 지원이 아닙니다.
+- 기본은 1배·전용 버튼 미지정. 설정 → 조작 설정에서 버튼을 지정할 수 있으며 SDL 오디오에서 사용합니다.
+- 실행 메뉴에서 1~8배 목표 조절. 문제가 있으면 1배로 돌아가세요.
+- 시옥편 저장 오류 안내창 처리 누락 보완 포함. **검은/흰 화면·진행 불가 전체의 해결 확인은 끝나지 않았습니다.**
+- 앱 PC 검사 157개 통과. 게임별 실제 배속·정상 구동 보장과는 다릅니다.
+
+[미완성 배속 안내·피드백 항목](BAM_OWL_Experimental_Fast_Forward_ko.txt) · [beta5.14 APK·대응 전체 소스](https://github.com/kitersos/bma-owl/releases/tag/v0.3.0-beta5.14)
+
+## 이전 beta5.10 ZIP 설치 종료 오류 수정
 
 - 게임·DLC가 함께 들어 있는 ZIP 설치 중 누락된 선택 파일을 읽다가 앱이 종료되는 원인 수정.
 - 화면 초기화 전 파일 접근 및 asset manager 초기화 실패 처리 보강.

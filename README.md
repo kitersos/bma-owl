@@ -3,7 +3,7 @@
 별이 빛나는 밤, 보라색 부엉이 밤울과 함께하는 Android PS Vita 에뮬레이터 베타입니다.
 기존 밤꽃vita의 새 이름이며, Vita3K/Vita3K+를 기반으로 원 프로젝트와 의존성의 저작권·라이선스를 유지합니다.
 
-**[APK·대응 전체 소스 다운로드](https://github.com/kitersos/bma-owl/releases/tag/v0.3.0-beta5.15)** · [전체 릴리스](https://github.com/kitersos/bma-owl/releases) · [한국어 사용 안내](https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.5/BAM_OWL_Manual_ko_beta5.5.txt)
+**[APK·대응 전체 소스 다운로드](https://github.com/kitersos/bma-owl/releases/tag/v0.3.0-beta5.16)** · [전체 릴리스](https://github.com/kitersos/bma-owl/releases) · [한국어 사용 안내](https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.5/BAM_OWL_Manual_ko_beta5.5.txt)
 
 ## 설치와 업데이트
 
@@ -13,7 +13,19 @@ beta4에서는 홈 우측 메뉴 → 업데이트 안내 → 다운로드 및 �
 처음 한 번 이 앱의 설치 출처 허용이 필요할 수 있고 마지막 설치 확인은 Android 화면에서 진행합니다.
 업데이트 기능이 없는 오래된 버전은 APK를 한 번 덮어 설치하세요. Android9(API28) 이상 ARM64용입니다.
 
-## beta5.15 스틱 감지·화면 꽉 채우기
+## beta5.16 화면 꽉 채우기 즉시 적용·복귀
+
+- 게임 메뉴에서 스위치를 켜면 즉시 꽉 채우기·게임별 저장. 끄면 즉시 원래 비율로 복귀합니다.
+- 별도 화면·배율 적용 버튼을 누르지 않아도 됩니다. 원래 비율로 되돌리기 버튼도 추가했습니다.
+- 홈 톱니바퀴 → 간편 설정 맨 위 ‘화면 비율’. 설정 상단에도 바로가기가 있습니다.
+- 기존 게임은 ‘이 화면 비율을 기존 게임 모두에 적용’에서 확인 후 일괄 변경할 수 있습니다.
+- 화면 비율만 저장하므로 별도로 조정 중인 해상도·셰이더·드라이버·키 설정은 함께 저장하지 않습니다.
+- 앱 PC181개 통과. **사용자가 연결된 레포클에서 스펠렁키·언더테일·시옥편 세 게임의 화면 동작을 확인했습니다.**
+- 화면 기능 확인 범위이며 세 게임의 전구간 호환성·성능을 보장하지 않습니다. **배속은 여전히 미완성 실험 기능입니다.**
+
+[화면 비율 사용법](BAM_OWL_Display_Fit_ko.txt) · [beta5.16 APK·대응 전체 소스](https://github.com/kitersos/bma-owl/releases/tag/v0.3.0-beta5.16)
+
+## 이전 beta5.15 스틱 감지·화면 꽉 채우기
 
 - 첫 실행에서 물리 스틱 확인 → 없는 쪽은 ‘지정 안 함’. 좌우 개별 해제·재감지와 축별 미지정 지원.
 - Pocket Advance 내장 스틱 없음 처리. 기존 설치·게임별 설정은 보존하며 터치 스틱은 계속 사용합니다.

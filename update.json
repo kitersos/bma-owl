@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "applicationId": "org.vita3kplus.duolitegr",
   "channel": "beta",
-  "versionCode": 140073,
-  "versionName": "0.3.0-beta5.14",
+  "versionCode": 140074,
+  "versionName": "0.3.0-beta5.15",
   "minSdk": 28,
-  "downloadUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.14/BAM_OWL_0.3.0-beta5.14_arm64.apk",
-  "sizeBytes": 76609758,
-  "sha256": "0bd767f1a3f2536a3ed964d59cea48cd09a9bfa2d638610012fb256033d831f1",
-  "sourceUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.14/BAM_OWL_0.3.0-beta5.14_Source.zip",
-  "sourceSha256": "2c111937963a4b83c6fae9dadad495fd39085ac7346b23fed0cbfe23687a845a",
-  "publishedAt": "2026-12-11T05:48:45.672147+00:00",
-  "releaseNotes": "밤울 (BAM OWL) 0.3.0-beta5.14\n\n【배속은 미완성 실험 기능입니다】\n정상 작동과 실제 2~8배 속도를 보장하지 않습니다.\n게임에 따라 소리만 빨라지고 화면 속도는 그대로일 수 있습니다.\n언더테일은 사용자 가속 제보, 스펠렁키는 소리만 가속 제보가 있습니다.\n기본은 1배이며 조작 설정에서 전용 버튼을 지정할 수 있습니다. SDL 오디오에서 사용하세요.\n문제가 있으면 실행 메뉴에서 1배로 돌아가세요.\n\n• 시옥편 저장 오류 안내창 처리 보완 포함\n• 시옥편 검은/흰 화면·진행 불가 전체의 해결 확인은 끝나지 않았습니다\n• 게임명·게임 ID·기기·목표 배수·화면/소리 변화를 제보해 주세요\n\n기존 앱을 삭제하지 말고 업데이트하세요."
+  "downloadUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.15/BAM_OWL_0.3.0-beta5.15_arm64.apk",
+  "sizeBytes": 76619578,
+  "sha256": "8cb10b5f23ebea84df762289ad8c4c753b5d901bd01ea35b4d469953ed2dbc01",
+  "sourceUrl": "https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.15/BAM_OWL_0.3.0-beta5.15_Source.zip",
+  "sourceSha256": "fc7263da3fc1fc1ff36d4e13484a4ffe6f6e1b58de85720d28e92df5a826218b",
+  "publishedAt": "2026-12-17T13:39:03.270255+00:00",
+  "releaseNotes": "밤울 (BAM OWL) 0.3.0-beta5.15\n• 첫 실행에서 물리 스틱 확인, 없는 쪽은 지정 안 함\n• 좌우 물리 스틱 개별 해제·다시 감지 및 터치 스틱 유지\n• 기존 게임은 해당 게임 조작 설정에서 없는 스틱을 직접 해제·저장하세요\n• 실행 메뉴에 화면 강제로 꽉 채우기: 3:2·4:3 등 지원\n• ‘이 게임에 화면·배율 적용’으로 저장, 픽셀 맞춤/FSR 처리 보완\n\n포켓 어드밴스 실기의 회전 해결 여부는 아직 확인 전입니다.\n배속은 미완성 실험 기능이며 소리만 빨라질 수 있습니다.\n기존 앱을 삭제하지 말고 업데이트하세요."
 }

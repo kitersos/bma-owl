@@ -3,7 +3,7 @@
 별이 빛나는 밤, 보라색 부엉이 밤울과 함께하는 Android PS Vita 에뮬레이터 베타입니다.
 기존 밤꽃vita의 새 이름이며, Vita3K/Vita3K+를 기반으로 원 프로젝트와 의존성의 저작권·라이선스를 유지합니다.
 
-**[APK·대응 전체 소스 다운로드](https://github.com/kitersos/bma-owl/releases/tag/v0.3.0-beta5.14)** · [전체 릴리스](https://github.com/kitersos/bma-owl/releases) · [한국어 사용 안내](https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.5/BAM_OWL_Manual_ko_beta5.5.txt)
+**[APK·대응 전체 소스 다운로드](https://github.com/kitersos/bma-owl/releases/tag/v0.3.0-beta5.15)** · [전체 릴리스](https://github.com/kitersos/bma-owl/releases) · [한국어 사용 안내](https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.5/BAM_OWL_Manual_ko_beta5.5.txt)
 
 ## 설치와 업데이트
 
@@ -13,7 +13,24 @@ beta4에서는 홈 우측 메뉴 → 업데이트 안내 → 다운로드 및 �
 처음 한 번 이 앱의 설치 출처 허용이 필요할 수 있고 마지막 설치 확인은 Android 화면에서 진행합니다.
 업데이트 기능이 없는 오래된 버전은 APK를 한 번 덮어 설치하세요. Android9(API28) 이상 ARM64용입니다.
 
-## beta5.14 배속 미완성 실험 베타
+## beta5.15 스틱 감지·화면 꽉 채우기
+
+- 첫 실행에서 물리 스틱 확인 → 없는 쪽은 ‘지정 안 함’. 좌우 개별 해제·재감지와 축별 미지정 지원.
+- Pocket Advance 내장 스틱 없음 처리. 기존 설치·게임별 설정은 보존하며 터치 스틱은 계속 사용합니다.
+- 기존 사용자는 해당 게임의 조작 설정에서 없는 스틱을 해제한 뒤 저장하세요. 외부 패드로 바꿀 때는 스틱 사용 여부를 확인하세요.
+- 실행 메뉴의 ‘화면 강제로 꽉 채우기’로 3:2·4:3 등 화면 전체에 맞춤. ‘이 게임에 화면·배율 적용’으로 게임별 저장.
+- 픽셀 맞춤과 충돌 방지 및 FSR 출력 크기 갱신 보완. 비율이 늘어나 보일 수 있습니다.
+- 앱 PC169개·입력/화면40개·UI 미리보기2개 검사 통과. **포켓 어드밴스 실기의 회전 해결 여부는 아직 미확인**입니다.
+- **배속은 여전히 미완성 실험 기능이며 실제 2~8배 가속을 보장하지 않습니다.**
+
+[사용 안내](BAM_OWL_Sticks_Display_ko.txt) · [beta5.15 APK·대응 전체 소스](https://github.com/kitersos/bma-owl/releases/tag/v0.3.0-beta5.15)
+
+아래 이미지는 실제 앱 UI를 PC에서 렌더링한 안내 자료입니다. 실기 게임 스크린샷이 아닙니다.
+
+![물리 스틱 설정 — PC UI 미리보기](https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.15/BAM_OWL_beta5.15_stick_setup.png)
+![화면 꽉 채우기 — PC UI 미리보기](https://github.com/kitersos/bma-owl/releases/download/v0.3.0-beta5.15/BAM_OWL_beta5.15_screen_fill.png)
+
+## 이전 beta5.14 배속 미완성 실험 베타
 
 > **배속은 미완성 실험 기능이며 정상 작동을 보장하지 않습니다.**
 > 2~8배는 목표값입니다. 게임에 따라 소리만 빨라지고 화면 속도는 그대로일 수 있습니다.
